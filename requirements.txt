@@ -1,0 +1,13 @@
+opencv-python
+mediapipe
+customtkinter
+pyautogui
+Pillow
+numpy
+edge-tts
+pygame
+pyttsx3
+psutil
+# Optional — studio-quality voice (requires ELEVENLABS_API_KEY env var)
+# Optional — Bluetooth support
+# pybluez

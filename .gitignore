@@ -1,0 +1,15 @@
+# Virtual Environment
+env/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# PyInstaller build files
+dist/
+build/
+*.spec
+
+# OS generated files
+.DS_Store
+Thumbs.db
